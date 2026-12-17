@@ -1,0 +1,16 @@
+# Core dependencies for the analysis, figure and training scripts.
+# Tested with Python 3.13 and the versions noted below; for the exact
+# environment used, see requirements-lock.txt.
+numpy          # tested 2.5.5
+pandas         # tested 3.1.2
+scipy          # tested 1.18.1
+scikit-learn   # tested 1.10.0
+matplotlib     # tested 3.11.2
+seaborn        # tested 0.13.2
+torch          # tested 2.15.0 (CPU); install a CUDA build from pytorch.org for GPU training
+openpyxl       # tested 3.1.5; needed to read the .xlsx files in data/info
+
+# Optional: only needed for crop_plots_batch.py (raw hyperspectral preprocessing,
+# which requires raw data not included in this repository)
+# rasterio
+# geopandas
