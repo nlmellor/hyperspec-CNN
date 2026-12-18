@@ -7,3 +7,4 @@ data/stats_by_plot_split/
 data/derived/
 temp/
 .venv/
+*.egg-info/

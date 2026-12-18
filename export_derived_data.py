@@ -21,7 +21,7 @@ shuffle=True, random_state=13, target GrainYield), and are checked against it.
 
 Run from the repository root, after extracting the Zenodo data:
 
-    python export_derived_data.py
+    python scripts/1_prepare/export_derived_data.py
 """
 
 import os

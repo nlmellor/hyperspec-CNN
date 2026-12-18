@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hyperspec-cnn"
+version = "1.0"
+description = "Shared code for the Hyperspec-CNN analysis scripts (lib/)"
+
+[tool.setuptools]
+package-dir = { "" = "lib" }
+py-modules = [
+    "hyperspectral_datasets",
+    "hyperspectral_models",
+    "hyperspectral_training",
+    "hyperspectral_training_VAE",
+    "hyperspectral_plotting",
+    "VAE_models",
+    "veg_indices_functions",
+    "stat_test",
+    "logger",
+]
